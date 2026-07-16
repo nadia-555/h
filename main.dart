@@ -1,22 +1,16 @@
 void main(){
-<<<<<<< HEAD
-
-}
-
-=======
   paymentMethod paymethode;
 paymethode=new jaibmethod();
 paymethode.pay(100.0);
 paymethode=new jwallybmethod();
 paymethode.pay(10.0);
+print("payment completed successfully");
 }
->>>>>>> dev2
+
 abstract class paymentMethod{
   bool pay(double amount);
 }
 
-<<<<<<< HEAD
-=======
 class jaibmethod implements paymentMethod{
   @override
   bool pay(double amount) {
@@ -32,4 +26,5 @@ class jaibmethod implements paymentMethod{
     return true;
   }
   }
->>>>>>> dev2
+
+
